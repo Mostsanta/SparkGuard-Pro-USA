@@ -1,0 +1,7 @@
+{
+  "name": "SparkGuard Pro - US Electrical Compliance Assistant",
+  "description": "A specialized handbook and AI assistant for US-based low-tier electricians and handymen, providing state-specific licensing info, power limits, and technical installation guides in a professional yellow-black theme.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
